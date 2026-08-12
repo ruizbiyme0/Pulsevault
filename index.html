@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Privacy Policy for Pulsevault, an offline rhythm runner with local progress and unlockable skins.">
+<title>Pulsevault — Privacy Policy</title>
+
+<style>
+:root{
+  --bg:#0f1118;--panel:#171b25;--panel2:#202635;--paper:#f5f6f8;
+  --ink:#242936;--muted:#6e7480;--line:#dce0e7;
+  --pink:#e95b91;--violet:#8b6ee8;--cyan:#59c6d6;
+  --yellow:#e8bf55;--green:#70ad7d;--white:#fff;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#e9edf2;color:var(--ink);line-height:1.65}
+.wrap{width:min(96%,1080px);margin:28px auto;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 24px 65px rgba(30,35,50,.18)}
+.top{padding:14px 22px;background:#090b10;color:#aeb5c2;display:flex;justify-content:space-between;gap:15px;font-size:12px}
+.hero{display:grid;grid-template-columns:.9fr 1.1fr;min-height:520px}
+.copy{padding:52px 42px;background:linear-gradient(145deg,#181c29,#0d1018);color:#fff;display:flex;flex-direction:column;justify-content:center}
+.tag{display:inline-block;width:max-content;padding:7px 12px;background:linear-gradient(90deg,var(--pink),var(--violet));border-radius:999px;font-size:12px;font-weight:bold;letter-spacing:1px}
+h1{margin:17px 0;font:700 clamp(50px,8vw,78px)/.95 Georgia,serif}
+.copy p{color:#c5cad4;font-size:17px}
+.note{margin-top:18px;padding:15px 16px;background:rgba(255,255,255,.05);border-left:4px solid var(--pink)}
+
+.stage{position:relative;overflow:hidden;background:
+linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px),
+#181d29;background-size:28px 28px}
+.hud{position:absolute;top:22px;left:24px;right:24px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.hud div{padding:11px;text-align:center;background:rgba(7,9,14,.72);border:1px solid #343b4b;border-radius:9px;color:#fff}
+.hud strong{display:block;font-size:17px}.hud span{font-size:10px;color:#939cab}
+
+.wave{position:absolute;left:7%;right:7%;top:48%;height:4px;background:#343b4a}
+.wave:before,.wave:after{content:"";position:absolute;top:50%;height:90px;width:36%;transform:translateY(-50%);
+background:repeating-linear-gradient(90deg,transparent 0 18px,var(--pink) 18px 22px,transparent 22px 34px)}
+.wave:before{left:4%}.wave:after{right:4%;background:repeating-linear-gradient(90deg,transparent 0 14px,var(--cyan) 14px 18px,transparent 18px 29px)}
+
+.runner{position:absolute;left:16%;bottom:88px;width:56px;height:56px;background:linear-gradient(145deg,var(--pink),var(--violet));border-radius:8px;transform:rotate(10deg);box-shadow:0 10px 20px rgba(0,0,0,.3)}
+.ground{position:absolute;left:0;right:0;bottom:58px;height:8px;background:#454d5f}
+
+.spike{position:absolute;bottom:66px;width:0;height:0;border-left:20px solid transparent;border-right:20px solid transparent;border-bottom:38px solid var(--yellow)}
+.s1{left:40%}.s2{left:55%}.s3{left:70%}
+.gap{position:absolute;left:47%;bottom:58px;width:70px;height:14px;background:#181d29}
+.flag{position:absolute;right:8%;bottom:66px;width:5px;height:120px;background:#d7dbe3}
+.flag:after{content:"";position:absolute;top:0;left:5px;border-top:18px solid transparent;border-bottom:18px solid transparent;border-left:44px solid var(--green)}
+
+.beat{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);padding:10px 16px;background:#0c0f16;color:#d6dbe5;border:1px solid #343c4d;border-radius:999px;font-size:11px}
+.progress{position:absolute;left:24px;right:24px;bottom:180px;height:8px;background:#343b49;border-radius:999px;overflow:hidden}
+.progress span{display:block;width:68%;height:100%;background:linear-gradient(90deg,var(--pink),var(--violet),var(--cyan))}
+
+.features{display:grid;grid-template-columns:repeat(5,1fr);background:#0d1017;color:#fff}
+.features div{padding:17px 10px;text-align:center;border-right:1px solid #2d3340}
+.features strong{display:block;font-size:13px}.features span{font-size:11px;color:#969eaa}
+
+main{padding:40px;background:var(--paper)}
+.intro{padding:22px;background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:28px}
+.timeline{position:relative;display:grid;gap:16px}
+.timeline:before{content:"";position:absolute;left:25px;top:20px;bottom:20px;width:3px;background:linear-gradient(var(--pink),var(--violet),var(--cyan))}
+.card{position:relative;margin-left:58px;padding:22px 24px;background:#fff;border:1px solid var(--line);border-radius:13px}
+.card:before{content:attr(data-beat);position:absolute;left:-54px;top:22px;width:40px;height:40px;display:grid;place-items:center;background:#181d29;color:#fff;border-radius:50%;font:700 11px Arial;box-shadow:0 0 0 5px var(--paper)}
+.card h2{margin:0 0 8px;font:700 22px Georgia,serif}
+.card p{margin:7px 0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:14px}
+.item{padding:12px;background:#f6f7f9;border:1px solid var(--line);border-radius:8px}
+.note2{margin-top:14px;padding:14px 16px;background:#eef7f0;border-left:4px solid var(--green);border-radius:8px}
+.contact{margin-top:14px;padding:18px;background:#131722;color:#fff;border-radius:10px;text-align:center}
+.contact a{color:#a9baf0;text-decoration:none;font-weight:bold}
+
+.end{margin-top:28px;padding:30px;text-align:center;background:linear-gradient(145deg,#1b2030,#0e1119);color:#fff;border-radius:15px}
+.end strong{font:700 22px Georgia,serif}.end p{color:#aeb5c2}
+footer{padding:21px 24px;background:#090b10;color:#969da8;display:flex;justify-content:space-between;gap:15px;font-size:12px}
+
+@media(max-width:820px){
+  .hero{grid-template-columns:1fr}.features{grid-template-columns:1fr 1fr}
+  .features div:last-child{grid-column:1/-1}.grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:540px){
+  .top,footer{flex-direction:column}.features,.grid{grid-template-columns:1fr}
+  .features div:last-child{grid-column:auto}.copy{padding:38px 22px}
+  main{padding:24px 18px}.stage{min-height:540px}.card{margin-left:48px}
+}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<div class="top">
+  <span>PULSEVAULT / PRIVACY POLICY</span>
+  <span>Offline rhythm runner • Local progress</span>
+</div>
+
+<section class="hero">
+
+  <div class="copy">
+    <span class="tag">Privacy Policy</span>
+    <h1>Pulsevault</h1>
+    <p>An offline rhythm-runner where your block races forward automatically and every jump is timed to the beat.</p>
+    <div class="note">No account. No connection. No ads. Level progress, best runs, and unlocked skins stay on your device.</div>
+  </div>
+
+  <div class="stage">
+
+    <div class="hud">
+      <div><strong>68%</strong><span>BEST RUN</span></div>
+      <div><strong>LEVEL 04</strong><span>ACTIVE TRACK</span></div>
+      <div><strong>142 BPM</strong><span>RHYTHM</span></div>
+    </div>
+
+    <div class="wave"></div>
+    <div class="progress"><span></span></div>
+
+    <div class="runner"></div>
+
+    <div class="spike s1"></div>
+    <div class="spike s2"></div>
+    <div class="spike s3"></div>
+
+    <div class="gap"></div>
+    <div class="ground"></div>
+    <div class="flag"></div>
+
+    <div class="beat">TAP → JUMP ON THE BEAT</div>
+
+  </div>
+
+</section>
+
+<div class="features">
+  <div><strong>Auto-Run</strong><span>Movement happens automatically</span></div>
+  <div><strong>Tap Jump</strong><span>One core input</span></div>
+  <div><strong>Beat Hazards</strong><span>Obstacles sync to music</span></div>
+  <div><strong>Best Progress</strong><span>Local level records</span></div>
+  <div><strong>Offline</strong><span>No account required</span></div>
+</div>
+
+<main>
+
+<section class="intro">
+  <strong>Privacy built around local play.</strong>
+  <p>Pulsevault is designed to run on your device. Gameplay information such as level progress, jump state, obstacle timing, unlocked skins, and best-run markers is used only to provide the game experience.</p>
+</section>
+
+<div class="timeline">
+
+<section class="card" data-beat="01">
+  <h2>About Pulsevault</h2>
+  <p>Pulsevault is an offline rhythm-runner where the player moves forward automatically while the user taps to jump over spikes, gaps, and other beat-synchronized hazards.</p>
+</section>
+
+<section class="card" data-beat="02">
+  <h2>Personal Information</h2>
+  <p>Pulsevault does not require a name, email address, phone number, password, payment details, contacts, precise location, or other personal profile information for core gameplay.</p>
+</section>
+
+<section class="card" data-beat="03">
+  <h2>Gameplay State</h2>
+  <p>The game may locally process information needed to run each attempt.</p>
+
+  <div class="grid">
+    <div class="item"><strong>Run Position</strong><br>Current place in the level</div>
+    <div class="item"><strong>Jump State</strong><br>Airborne or grounded</div>
+    <div class="item"><strong>Hazards</strong><br>Obstacle positions</div>
+    <div class="item"><strong>Beat Timing</strong><br>Level synchronization</div>
+    <div class="item"><strong>Progress</strong><br>Distance reached</div>
+    <div class="item"><strong>Completion</strong><br>Finished level state</div>
+  </div>
+
+  <div class="note2">Gameplay-state calculations are performed locally and are not used to identify the player.</div>
+</section>
+
+<section class="card" data-beat="04">
+  <h2>Tap and Jump Input</h2>
+  <p>Pulsevault processes taps so the block can jump during an active run. These touch interactions are ordinary game controls and are not personal information.</p>
+</section>
+
+<section class="card" data-beat="05">
+  <h2>Automatic Movement</h2>
+  <p>The player's block advances automatically through each level. Forward movement, speed, collision checks, and level position are handled locally by the game.</p>
+</section>
+
+<section class="card" data-beat="06">
+  <h2>Rhythm and Music Timing</h2>
+  <p>Levels may synchronize obstacles, jumps, gaps, and movement sequences to their built-in music tracks.</p>
+  <p>This timing describes the game's internal rhythm system and does not analyze music from the user's microphone or device library.</p>
+</section>
+
+<section class="card" data-beat="07">
+  <h2>Hazards and Collisions</h2>
+  <p>Pulsevault may detect collisions with spikes, walls, gaps, or other level hazards. A collision can end the current run and return the player to the beginning of the level.</p>
+</section>
+
+<section class="card" data-beat="08">
+  <h2>Best Run Progress</h2>
+  <p>The game may store the furthest point reached in each level so players can compare later attempts with their personal best.</p>
+  <div class="note2">Best-progress markers are stored locally and are not submitted to a public online leaderboard.</div>
+</section>
+
+<section class="card" data-beat="09">
+  <h2>Level Progression</h2>
+  <p>Pulsevault may save completed levels and progression through the handcrafted level sequence so the player can continue later.</p>
+</section>
+
+<section class="card" data-beat="10">
+  <h2>Unlockable Skins</h2>
+  <p>The game may include cosmetic block skins that unlock through gameplay. Unlocked and selected skins may be stored locally as game progress.</p>
+</section>
+
+<section class="card" data-beat="11">
+  <h2>Local Storage</h2>
+  <p>Pulsevault may save basic information such as completed levels, best progress, unlocked skins, selected skin, sound settings, and visual preferences.</p>
+</section>
+
+<section class="card" data-beat="12">
+  <h2>Offline Operation</h2>
+  <p>Core gameplay is designed to work without an internet connection. Auto-running, jumping, collision detection, level music, progress tracking, and skin unlocks do not require a remote game server.</p>
+</section>
+
+<section class="card" data-beat="13">
+  <h2>No Cloud Account</h2>
+  <p>Pulsevault does not require a developer-operated user account or cloud synchronization service for its core functionality.</p>
+</section>
+
+<section class="card" data-beat="14">
+  <h2>Device Permissions</h2>
+  <p>Core gameplay does not require access to contacts, camera, microphone, precise location, messages, call history, photos, or personal documents.</p>
+</section>
+
+<section class="card" data-beat="15">
+  <h2>Advertising</h2>
+  <p>Pulsevault is designed as an ad-free game. The core game does not require an advertising identifier.</p>
+</section>
+
+<section class="card" data-beat="16">
+  <h2>Tracking and Profiling</h2>
+  <p>Pulsevault does not use jump timing, failed attempts, level progress, best runs, or skin choices to create advertising or cross-app behavioral profiles.</p>
+</section>
+
+<section class="card" data-beat="17">
+  <h2>Third-Party Sharing</h2>
+  <p>Pulsevault does not sell, rent, or trade local gameplay progress, best-run information, cosmetic choices, or personal information to advertisers or data brokers.</p>
+</section>
+
+<section class="card" data-beat="18">
+  <h2>Children's Privacy</h2>
+  <p>No personal information must be submitted to the developer in order to play Pulsevault.</p>
+</section>
+
+<section class="card" data-beat="19">
+  <h2>Removing Local Data</h2>
+  <p>Locally stored Pulsevault information can generally be removed by clearing the application's storage or uninstalling the app.</p>
+</section>
+
+<section class="card" data-beat="20">
+  <h2>Changes to This Privacy Policy</h2>
+  <p>This Privacy Policy may be updated if future versions of Pulsevault introduce new features or change how information is handled.</p>
+  <p><strong>Last updated:</strong> August 13, 2026</p>
+</section>
+
+<section class="card" data-beat="@">
+  <h2>Contact</h2>
+  <p>Questions about Pulsevault or this Privacy Policy may be sent to:</p>
+
+  <div class="contact">
+    <a href="mailto:ruizbiyme0@gmail.com">ruizbiyme0@gmail.com</a>
+  </div>
+</section>
+
+</div>
+
+<div class="end">
+  <strong>Feel the beat. Time the jump. Keep the run local.</strong>
+  <p>Pulsevault is designed around offline rhythm gameplay with no account, no ads, and locally stored progress.</p>
+</div>
+
+</main>
+
+<footer>
+  <span>© 2026 Pulsevault. All rights reserved.</span>
+  <span>Run · Rhythm · Jump · Progress · Offline</span>
+</footer>
+
+</div>
+</body>
+</html>
